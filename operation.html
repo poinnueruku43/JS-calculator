@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>operation</title>
+    
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 50px;
+}
+
+h1 {
+    font-family: lucida calligraphy;
+    color: rgb(254, 7, 126);
+}
+
+input {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 18px;
+    margin: 5px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+h2 {
+    color: white;
+}
+</style>
+
+</head>
+<body>
+    <h1>Operation perform</h1>
+    <input type="number" id="num1" placeholder="first number">
+    <br>
+    <input type="number" id="num2" placeholder="second number">
+    <br>
+    <button onclick="addNumbers()">Add</button>
+    <button onclick="subNumbers()">sub</button>
+    <button onclick="mulNumbers()">mul</button>
+    <button onclick="divNumbers()">div</button>
+    <h2 id="result"></h2>
+    <script>
+        function addNumbers(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let sum=a+b;
+            document.getElementById("result").innerHTML="Result="+sum;
+        }
+        function subNumbers(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let sub=a-b;
+            document.getElementById("result").innerHTML="Result="+sub;
+        }
+        function mulNumbers(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let mul=a*b;
+            document.getElementById("result").innerHTML="Result="+mul;
+        }
+        function divNumbers(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+                let div=a/b;
+                document.getElementById("result").innerHTML="Result="+div;
+            }
+    </script>   
+</body>
+</html>
